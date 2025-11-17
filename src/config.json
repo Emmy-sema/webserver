@@ -1,0 +1,4 @@
+{
+  "ports": [80, 12, 100],
+  "parent_folder": "website"
+}

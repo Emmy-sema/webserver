@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Failure — A Brief Reflection</title>
+  <meta name="description" content="A small, philosophical site about failure: its lessons, shape, and strange gifts." />
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#111827;
+      --muted:#9ca3af;
+      --accent:#f59e0b; /* amber */
+      --glass: rgba(255,255,255,0.04);
+      color-scheme: dark;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071028);color:#e6eef8}
+    .wrap{max-width:880px;margin:48px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0ea5a1,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:28px}
+    p.lead{margin-top:8px;color:var(--muted);line-height:1.6}
+
+    main{margin-top:28px;display:grid;grid-template-columns:1fr;gap:18px}
+    article.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .section-title{font-weight:600;margin:0 0 8px 0}
+    blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--accent);background:linear-gradient(90deg, rgba(245,158,11,0.04), transparent);color:#fff}
+    .muted{color:var(--muted)}
+    ul{margin:8px 0 0 20px}
+
+    footer{margin-top:32px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (min-width:800px){
+      main{grid-template-columns: 1fr 320px}
+    }
+
+    /* small flourish */
+    .eyebrow{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+    .note{font-size:14px;color:var(--muted);line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    .cta{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:8px;background:var(--accent);color:#08111b;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">F</div>
+      <div>
+        <h1>Failure — A Brief Reflection</h1>
+        <p class="lead">Failure is not an absence but a particular kind of presence: a stern teacher that insists we pay attention. This small site collects short, philosophical notes about how failure shapes us.</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="card">
+        <p class="eyebrow">What failure asks of us</p>
+        <h2 class="section-title">Attend</h2>
+        <p class="note">The first thing failure asks is attention. When an attempt collapses, the noise it makes is a map — of assumptions, of blind spots, of habits that no longer serve. To attend is not merely to acknowledge defeat; it is to read the contours of why it happened.</p>
+
+        <h2 class="section-title">Listen</h2>
+        <p class="note">Failure speaks in fragments: the half-formed idea that was never tested, the rushed compromise, the quiet negligences. Listening is patient work — you must slow down enough to hear the grammar of the mistake.</p>
+
+        <h2 class="section-title">Turn</h2>
+        <p class="note">Once you have listened, failure asks you to turn: to alter trajectory, not necessarily to retreat. There is a difference between stubborn repetition and disciplined revision. The latter is the ethical response to the lessons failure offers.</p>
+
+        <blockquote>
+          "Failure is the tuition we pay for mastery; its currency is humility."
+        </blockquote>
+
+      </article>
+
+      <aside class="card">
+        <p class="eyebrow">Short meditations</p>
+        <ul>
+          <li><strong>Failure clarifies value.</strong> When something fails, what remains desirable becomes visible.</li>
+          <li><strong>Failure is temporal.</strong> A failure is an event, not an identity; resist the narration that makes it permanent.</li>
+          <li><strong>Failure reassigns meaning.</strong> The same setback can be a catastrophe or an invitation depending on the story you tell afterwards.</li>
+          <li><strong>Failure is communal.</strong> Shared failures make for honest communities — where repair is practiced rather than denied.</li>
+        </ul>
+
+        <p style="margin-top:14px" class="muted">A short exercise: name one recent failure and write the exact assumptions that led to it. Three sentences. No excuses.</p>
+
+        <p style="margin-top:14px"><a class="cta" href="#">Try the exercise</a></p>
+      </aside>
+
+      <article class="card">
+        <p class="eyebrow">A philosopher's corner</p>
+        <h2 class="section-title">On the ethics of failing</h2>
+        <p class="note">Philosophers have long treated failure as a moral and epistemic phenomenon. To fail ethically is to fail while retaining an obligation to others: to own the harm, to repair, and to learn. To fail selfishly is to deny others the chance to understand and recover. Thus, how we fail is as important as the fact that we do.</p>
+
+        <h2 class="section-title">On the aesthetics of failure</h2>
+        <p class="note">There is a strange beauty in imperfect things. Wabi-sabi — the Japanese aesthetic of impermanence and imperfection — celebrates cracks and stains as memory. Failure, too, can become part of a life’s texture if we allow its marks to inform our craft without defining our worth.</p>
+
+      </article>
+
+    </main>
+
+    <footer>
+      <div class="muted">Made for quiet thought · Reflect, revise, repeat</div>
+    </footer>
+  </div>
+</body>
+</html>
